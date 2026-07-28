@@ -20,7 +20,7 @@
     "https": "^1.0.0",
     "jsonwebtoken": "^8.5.1",
     "mongo-sanitize": "^1.1.0",
-    "mongoose": "^5.11.5",
+    "mongoose": "^6.13.10",
     "node-fetch": "^2.6.1",
     "react-router-dom": "^5.2.0",
     "request": "^2.88.2"
